@@ -9,7 +9,7 @@ A PyTorch implementation of a **multi-task deep learning pipeline** built on a V
 Experiment tracking is done via **Weights & Biases (WandB)**.
 
 **github : "https://github.com/Adarsh17-69/DA6401_A2_AM24M002"
-**w&b : ""
+**w&b : "https://wandb.ai/am24m002-iit-madras-foundation/da6401_a2/reports/DA6401_ASSIGNMENT_2--VmlldzoxNjUxNjU2OQ?accessToken=ryjml5k3xs34wzk3chjno4dtmx7iz9etchhy6t04cmoin2aqv8772wsce5qivd1d"
 
 ---
 
